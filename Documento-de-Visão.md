@@ -1,46 +1,45 @@
-# 1. Escopo do Projeto
+#1. Escopo do Projeto
 Delimitar as características desse projeto. Descrever do que se trata, deixando claro o contexto abordado.
 
-Nesse projeto tenta resolver o problema recorrente de advertências para alunos no qual ainda se usa o método antigo do papel e caneta, tenta-se criar um sistema no qual o aluno sempre recebe a sua notificação de advertência sem falhas (acontecer um desencontro entre aluno e docente), podendo não somente o controle disciplinar disciplinar atribuir essas notificações como também os professores do aluno (também ter acesso a nome, disciplina e data do ocorrido), atribuir um meio para que o aluno saiba quantas advertências tem e quantas faltam para ser suspenso ou algo pior, notificar o coordenador sempre que o professor atribuir alguma advertência, os pais também devem ser notificados toda vez que o aluno sofrer uma punição e também quando o aluno for suspenso ou expulso para não ocorrer situações em que o aluno seja expulso e os pais fiquem revoltados pois não sabiam da situação escolar do filho.     
+Nesse projeto tenta resolver o problema recorrente de advertências para alunos no qual ainda se usa o método antigo do papel e caneta, tenta-se criar um sistema no qual o aluno sempre recebe sua notificação de advertência sem falhas (acontecer um desencontro entre aluno e docente), poder não somente o controle disciplinar disciplinar atribuir essas notificações como também os professores do aluno (também ter acesso a nome, disciplina e dados do ofício), atribuir um meio para que o aluno saiba quantas propagandas tem e quantas faltam para ser suspenso ou algo pior, notificar o coordenador sempre que o professor atribuir alguma publicidade, os pais também devem ser notificados toda vez que o aluno sofrer uma punição e o também quando o aluno para suspenso ou expulso para não operar situações em que o aluno seja expulso e os pais fiquem revoltados pois não sabem da situação escolar do filho.     
 
-# 2. Problema
+#2. Problema
 
 ## 2.1 Instrução do Problema
-|   |   |
+| | |
 |---|---|
 |**O Problema**|**Descrição**|
 |Medida Disciplinar contra alunos que quebram as regras do instituto|Como resolver esse problema e como comunicar os pais dos responsáveis|
-|**O que afeta**|
-|Afeta tanto o aluno quanto a imagem do instituto|
-|**O impacto do problema é**|Que "prejuízos" causa.|
-|**Uma solução seria**|Descreva a solução.|
+|**O que afeta**|Afeta tanto o aluno quanto a imagem do instituto|
+|**O impacto do problema é**|O fato de somente a direção do instituto poder adicionar ou remover essas advertências torna o processo lento e demorado, causando problemas para os professores e coordenação sem citar o fato da desinformação para os pais que muitas vezes não sabem de nada até que se torne algo mais grave|
+|**Uma solução seria**|Criação de um sistema que automatize essa função de notificar tanto a coordenação do instituto quanto os pais do alunos e a possibilidade de professores poderem atribuir também essas notificações|
 
 ## 2.2 Problemas a serem resolvidos
-Criar um meio de gerenciar essas advertências dadas a os alunos, um meio de não somente a coordenação ter acesso a essas advertências (Professores também). Os pais terem um meio de serem notificados quando isso ocorrer, um meio para notificar tanto o aluno quanto o pai caso o aluno esteja já em uma zona de risco para ser suspenso ou ter a matricula cancelada|
+Criar um meio de gerenciar essas propagandas dadas a os alunos, um meio de não parecer a coordenação ter acesso a essas propagandas (Professores também). Os pais terem um meio de serem notificados quando isso acontecer, um meio para notar tanto o aluno quanto o pai caso o aluno esteja já em uma zona de riso para ser suspenso ou ter uma matrícula cancelada|
 
-# 3. Descrição da Parte Interessada e do Usuário
+#3. Descrição da Parte Interessada e do Usuário
 
-# Parte Interessada
-|   |   |
+#Parte Interessada
+| | |
 |---|---|
 |**Parte Interessada**|**Descrição**|
-|Reitoria do Instituto||
-|Direção do Campus||
-|Coordenador do Curso||
-|Professor||
-|MEC||
+|Reitoria do Instituto|Ela funciona como a “sede central” que coordena, supervisiona e define as políticas gerais para todos os campu ligados ao instituto.|
+|Direção do Campus|Administra o campus|
+|Coordenador do Curso|Responsável pelo curso e pelas normas dos alunos no qual eles seguem orienta também os professores|
+|Professor|Orienta os alunos e quem sabe o que lese fazem durante o período de aula, também sabem com mais facilidade se eles quebram alguma norma|
+|MEC|Órgão regulador que define normas e padrões para a educação superior responsável pela administração de ensino|
 
 Reitoria do IFPI, Alunos, Pais, Direção do Campus, Coordenador do Curso, Professor, MEC
 
-# 4. Visão Geral do Produto
+#4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
 
 ## 4.2 Resumo dos Recursos
 
-# 5. Recursos do Produto (Funcionalidades)
+#5. Recursos do Produto (Funcionalidades)
 
-# 6. Restrições
+#6. Restrições
 
 ## 6.1 Restrições de Design
 
@@ -48,4 +47,4 @@ Reitoria do IFPI, Alunos, Pais, Direção do Campus, Coordenador do Curso, Profe
 
 ## 6.3 Restrições de Metodologia (Processos e Ferramentas) 
 
-# 7. Fluxo do Processo
+#7. Fluxo do Processo
