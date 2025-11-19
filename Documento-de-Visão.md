@@ -1,9 +1,9 @@
-#1. Escopo do Projeto
+# 1. Escopo do Projeto
 Delimitar as características desse projeto. Descrever do que se trata, deixando claro o contexto abordado.
 
 Nesse projeto tenta resolver o problema recorrente de advertências para alunos no qual ainda se usa o método antigo do papel e caneta, tenta-se criar um sistema no qual o aluno sempre recebe sua notificação de advertência sem falhas (acontecer um desencontro entre aluno e docente), poder não somente o controle disciplinar disciplinar atribuir essas notificações como também os professores do aluno (também ter acesso a nome, disciplina e dados do ofício), atribuir um meio para que o aluno saiba quantas propagandas tem e quantas faltam para ser suspenso ou algo pior, notificar o coordenador sempre que o professor atribuir alguma publicidade, os pais também devem ser notificados toda vez que o aluno sofrer uma punição e o também quando o aluno para suspenso ou expulso para não operar situações em que o aluno seja expulso e os pais fiquem revoltados pois não sabem da situação escolar do filho.     
 
-#2. Problema
+# 2. Problema
 
 ## 2.1 Instrução do Problema
 | | |
