@@ -17,9 +17,9 @@ Nesse projeto tenta resolver o problema recorrente de advertências para alunos 
 ## 2.2 Problemas a serem resolvidos
 Criar um meio de gerenciar essas propagandas dadas a os alunos, um meio de não parecer a coordenação ter acesso a essas propagandas (Professores também). Os pais terem um meio de serem notificados quando isso acontecer, um meio para notar tanto o aluno quanto o pai caso o aluno esteja já em uma zona de riso para ser suspenso ou ter uma matrícula cancelada|
 
-#3. Descrição da Parte Interessada e do Usuário
+# 3. Descrição da Parte Interessada e do Usuário
 
-#Parte Interessada
+# Parte Interessada
 | | |
 |---|---|
 |**Parte Interessada**|**Descrição**|
@@ -29,17 +29,32 @@ Criar um meio de gerenciar essas propagandas dadas a os alunos, um meio de não 
 |Professor|Orienta os alunos e quem sabe o que lese fazem durante o período de aula, também sabem com mais facilidade se eles quebram alguma norma|
 |MEC|Órgão regulador que define normas e padrões para a educação superior responsável pela administração de ensino|
 
-Reitoria do IFPI, Alunos, Pais, Direção do Campus, Coordenador do Curso, Professor, MEC
+|||
+|---|---|
+|**Usuário**|**Descrição**|
+|Aluno|- Recebe notificações de advertência imediatamente após serem registradas. Tem acesso ao histórico de advertências, faltas e status disciplinar. Visualiza quantas advertências acumulou e quantas faltam para resultar em suspensão ou expulsão. Mantém transparência no acompanhamento de sua própria situação escolar. Garante que não haja desencontro de informações entre docente e discente.|
+|Professor|- Pode registrar advertências diretamente no sistema para os alunos que leciona. Tem acesso à ficha do aluno (nome, turma, disciplina, dados do ofício). Integra o registro de ocorrências disciplinares sem depender exclusivamente da equipe de controle disciplinar. Aciona automaticamente notificações ao coordenador após registrar uma advertência.|
+|Controle Disciplinar|- Responsável por validar, revisar e acompanhar todas as advertências inseridas pelos professores. Pode criar novas advertências, editar ou remover se necessário. Monitora alunos com alto número de ocorrências. Gerencia critérios de suspensão, expulsão e advertências gerais. Garante que notificações sejam entregues corretamente a alunos, professores, coordenadores e pais.|
+|Coordenador|- Recebe notificações automáticas sempre que um professor registra uma advertência. Acompanha o comportamento dos alunos e o volume de advertências por turma e disciplina. Pode intervir em casos críticos antes que evoluam para suspensão/expulsão. Supervisiona a atuação dos professores e da equipe disciplinar.|
+|Pais e Responsáveis|- São notificados automaticamente toda vez que o aluno receber qualquer punição (advertência, suspensão ou expulsão). Recebem informações detalhadas para evitar conflitos ou falta de conhecimento sobre a situação escolar do filho. Acompanham a evolução disciplinar do aluno e recebem alertas sobre riscos de suspensão. Garante que o responsável esteja sempre ciente, evitando situações de “surpresa” ou reclamações posteriores.|
+|Direção|- Acesso global aos registros disciplinares. Pode gerar relatórios gerais para tomada de decisões administrativas. Supervisiona coordenadores e políticas de disciplina da escola.|
 
-#4. Visão Geral do Produto
+# 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
 
 ## 4.2 Resumo dos Recursos
 
-#5. Recursos do Produto (Funcionalidades)
-
-#6. Restrições
+# 5. Recursos do Produto (Funcionalidades)
+|||
+|---|---|
+|**Funcionalidades**|**Descrição**|
+|Registro de Advertências|Permite que professores e a equipe disciplinar registrem advertências no sistema de forma rápida e padronizada. Cada advertência contém: motivo, data, disciplina, professor responsável e nível de gravidade. O registro gera notificações automáticas ao aluno, pais e coordenador.|
+|Notificações Automáticas|O sistema envia alertas instantâneos para todos os envolvidos: alunos, pais/responsáveis, coordenador e equipe disciplinar. Notificações são enviadas em casos de advertência, suspensão, expulsão ou quando o aluno atinge limites críticos de penalidades.|
+|Painel do Aluno|O aluno pode visualizar quantas advertências possui, seus detalhes, quantas faltam para suspensão/expulsão, e o histórico completo das ocorrências. O painel impede desencontros de informações entre aluno e docente.|
+|Gerenciamento Disciplinar|A equipe disciplinar pode administrar todas as punições: criar, revisar, editar e excluir advertências. Também acompanha alunos recorrentes, aplica suspensão quando necessário e controla relatórios de comportamento.|
+|Monitoramento e Relatórios para coordenadores e Direção|A equipe disciplinar pode administrar todas as punições: criar, revisar, editar e excluir advertências. Também acompanha alunos recorrentes, aplica suspensão quando necessário e controla relatórios de comportamento.|
+# 6. Restrições
 
 ## 6.1 Restrições de Design
 
@@ -47,4 +62,4 @@ Reitoria do IFPI, Alunos, Pais, Direção do Campus, Coordenador do Curso, Profe
 
 ## 6.3 Restrições de Metodologia (Processos e Ferramentas) 
 
-#7. Fluxo do Processo
+# 7. Fluxo do Processo
