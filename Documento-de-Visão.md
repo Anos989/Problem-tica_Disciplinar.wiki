@@ -88,3 +88,7 @@ Uma ferramenta de apoio à gestão, gerando relatórios e gráficos para tomada 
 ## 6.3 Restrições de Metodologia (Processos e Ferramentas) 
 
 # 7. Fluxo do Processo
+
+# 8. Diagrama de Caso de Uso
+
+![Diagrama_Mike](https://github.com/user-attachments/assets/8b94b3ba-e9d7-419d-b8df-5cf605fe52c0)
