@@ -15,7 +15,7 @@ Nesse projeto tenta resolver o problema recorrente de advertências para alunos 
 |**Uma solução seria**|Criação de um sistema que automatize essa função de notificar tanto a coordenação do instituto quanto os pais do alunos e a possibilidade de professores poderem atribuir também essas notificações|
 
 ## 2.2 Problemas a serem resolvidos
-Criar um meio de gerenciar essas propagandas dadas a os alunos, um meio de não parecer a coordenação ter acesso a essas propagandas (Professores também). Os pais terem um meio de serem notificados quando isso acontecer, um meio para notar tanto o aluno quanto o pai caso o aluno esteja já em uma zona de riso para ser suspenso ou ter uma matrícula cancelada|
+Criar um meio de gerenciar essas advertências dadas para os alunos, um meio no qual a coordenação tenha acesso a essas advertências (Professores também). Os pais também possam ter um meio de serem notificados quando isso acontecer, um meio para notificar tanto o aluno quanto o pai caso o aluno esteja já em uma zona de riso para ser suspenso ou ter uma matrícula cancelada e por fim um meio para que o professor ou a gestão de ensino possa ter acesso a todas as advertências que aquele aluno tem no geral de uma forma pratica e rápida.
 
 # 3. Descrição da Parte Interessada e do Usuário
 
@@ -41,10 +41,35 @@ Criar um meio de gerenciar essas propagandas dadas a os alunos, um meio de não 
 
 # 4. Visão Geral do Produto
 
+Um produto com intuito de ajudar uma instituição de ensino a melhorar o sistema de advertências de uma forma que se tenha o máximo de eficiência nesse sistema de forma que ele seja intuitivo tanto para a gestão do instituto quanto para os pais e alunos.  
+
 ## 4.1 Perspectiva do Produto
+
+O sistema de Advertências Escolares é uma aplicação web/mobile integrada ao ambiente acadêmico da instituição. Ele substitui completamente o processo tradicional de registros disciplinares feitos em papel e dependentes exclusivamente da equipe administrativa.
+
+Funcionamento do Produto:
+
+Um sistema centralizado de registros disciplinares, acessível por professores, coordenadores, controle disciplinar, direção, alunos e pais.
+
+Uma plataforma de comunicação automática, garantindo que nenhuma advertência, suspensão ou expulsão passe despercebida.
+
+Um painel de acompanhamento para cada perfil de usuário.
+
+Um meio de prevenção de conflitos, permitindo que pais e alunos saibam claramente o que está acontecendo.
+
+Uma ferramenta de apoio à gestão, gerando relatórios e gráficos para tomada de decisão institucional.
 
 ## 4.2 Resumo dos Recursos
 
+|||
+|---|---|
+|Registro de Advertências|Professores e a gestão disciplinar conseguem registrar ocorrências de maneira rápida e intuitiva|
+|Notificações Automáticas|Um sistema que envia assim que detecta qualquer inconsistência na ficha do aluno|
+|Painel do Aluno|O aluno consegue acompanhar em tempo real as advertências e os riscos que ele corre de forma completa|
+|Gestão Disciplinar|Controle disciplinar gerencia penalidades e casos também aplica suspensões|
+|Acompanhamento dos Pais|Pais recebem notificações sempre que o aluno sofre punições e acompanham sua situação.|
+|Sistema de Alerta|Notifica aluno, pais e coordenação quando o aluno está próximo de suspensão/expulsão.|
+|Registro Integrado por Disciplina|Liga cada advertência ao professor, disciplina e motivo, garantindo rastreabilidade.|
 # 5. Recursos do Produto (Funcionalidades)
 |||
 |---|---|
