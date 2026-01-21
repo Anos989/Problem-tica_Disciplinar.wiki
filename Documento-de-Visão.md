@@ -80,15 +80,91 @@ Uma ferramenta de apoio à gestão, gerando relatórios e gráficos para tomada 
 |Gerenciamento Disciplinar|A equipe disciplinar pode administrar todas as punições: criar, revisar, editar e excluir advertências. Também acompanha alunos recorrentes, aplica suspensão quando necessário e controla relatórios de comportamento.|
 |Monitoramento e Relatórios para coordenadores e Direção|A equipe disciplinar pode administrar todas as punições: criar, revisar, editar e excluir advertências. Também acompanha alunos recorrentes, aplica suspensão quando necessário e controla relatórios de comportamento.|
 # 6. Restrições
+Este projeto possui algumas restrições que precisam ser consideradas durante seu desenvolvimento e implantação. Essas restrições envolvem aspectos técnicos, de segurança, metodológicos e institucionais, que influenciam diretamente as decisões de projeto, implementação e manutenção do sistema de advertências escolares.
 
+As restrições não impedem a execução do projeto, mas delimitam como ele deve ser desenvolvido para garantir viabilidade, confiabilidade, conformidade legal e aceitação por parte da instituição de ensino.
 ## 6.1 Restrições de Design
+O design do sistema deve respeitar algumas limitações e diretrizes específicas:
 
+Interface simples e intuitiva: O sistema deve ser fácil de usar para todos os perfis (alunos, pais, professores, coordenação e direção), incluindo usuários com pouca familiaridade com tecnologia.
+
+Responsividade: O design deve se adaptar a diferentes dispositivos (computadores, tablets e smartphones), já que pais e alunos podem acessar o sistema por dispositivos móveis.
+
+Padronização visual: O layout deve seguir a identidade visual da instituição de ensino, respeitando cores, logotipos e padrões institucionais.
+
+Acessibilidade: O sistema deve atender princípios básicos de acessibilidade, como textos legíveis, contraste adequado e navegação clara, possibilitando o uso por pessoas com necessidades especiais.
+
+Limitação de personalização: Usuários comuns (alunos e pais) não poderão alterar o layout ou estrutura do sistema, garantindo uniformidade e evitando erros de uso.
 ## 6.2 Restrições de Segurança
+Por se tratar de um sistema que lida com dados sensíveis (informações pessoais, histórico disciplinar e dados de menores de idade), a segurança é uma restrição crítica:
 
+Controle de acesso por perfil: Cada usuário terá permissões específicas (ex.: aluno não pode editar advertências, pais não podem registrar ocorrências).
+
+Autenticação segura: Acesso ao sistema por meio de login e senha, com possibilidade de autenticação em dois fatores.
+
+Proteção de dados pessoais: O sistema deve estar em conformidade com a LGPD (Lei Geral de Proteção de Dados), garantindo privacidade e confidencialidade.
+
+Registro de atividades (logs): Todas as ações realizadas no sistema (criação, edição ou exclusão de advertências) devem ser registradas para auditoria.
+
+Criptografia de dados sensíveis: Informações armazenadas e transmitidas devem ser protegidas contra acessos não autorizados.
+
+Impossibilidade de exclusão não autorizada: Advertências não podem ser apagadas sem permissão do controle disciplinar ou da direção.
 ## 6.3 Restrições de Metodologia (Processos e Ferramentas) 
+O desenvolvimento do sistema também está sujeito a restrições relacionadas aos métodos e ferramentas utilizados:
 
+Uso de tecnologias compatíveis: As ferramentas escolhidas devem ser compatíveis com a infraestrutura tecnológica da instituição.
+
+Metodologia de desenvolvimento organizada: O projeto deve seguir uma metodologia estruturada (ex.: incremental ou ágil), permitindo testes contínuos e validação com usuários reais.
+
+Limitação de recursos humanos: O desenvolvimento pode ser feito por uma equipe reduzida, exigindo priorização das funcionalidades essenciais.
+
+Testes obrigatórios: Antes da implantação, o sistema deve passar por testes funcionais, de segurança e de usabilidade.
+
+Documentação clara: Todo o sistema deve ser documentado para facilitar manutenção futura e treinamento de novos usuários.
+
+Dependência de aprovação institucional: Alterações significativas no sistema podem depender de autorização da direção ou da reitoria.
 # 7. Fluxo do Processo
+O fluxo do processo descreve como o sistema funciona desde o momento em que ocorre uma infração até a comunicação com todas as partes envolvidas:
 
+1. Ocorrência da infração
+O aluno comete uma infração durante a aula ou atividade acadêmica.
+
+2. Registro da advertência
+O professor acessa o sistema e registra a advertência, informando:
+
+Nome do aluno
+
+Disciplina
+
+Motivo da advertência
+
+Nível de gravidade
+
+3. Validação do registro
+A advertência fica disponível para o controle disciplinar, que pode validar, revisar ou complementar as informações, se necessário.
+
+4. Notificações automáticas
+Após o registro:
+
+O aluno recebe a notificação imediatamente
+
+Os pais ou responsáveis são notificados
+
+O coordenador do curso recebe um alerta
+
+A direção pode visualizar o registro no painel geral
+
+5. Atualização do histórico disciplinar
+O sistema atualiza automaticamente o histórico do aluno, contabilizando o número de advertências.
+
+6. Sistema de alerta preventivo
+Caso o aluno se aproxime do limite para suspensão ou expulsão, o sistema emite alertas automáticos para aluno, pais e coordenação.
+
+7. Ações disciplinares
+Se necessário, o controle disciplinar ou a direção aplica medidas como suspensão ou expulsão, que também geram notificações automáticas.
+
+8. Consulta e relatórios
+Coordenadores e direção podem gerar relatórios para acompanhamento, análise de comportamento e tomada de decisões institucionais.
 # 8. Diagrama de Caso de Uso
 
 ![Diagrama_Mike](https://github.com/user-attachments/assets/8b94b3ba-e9d7-419d-b8df-5cf605fe52c0)
