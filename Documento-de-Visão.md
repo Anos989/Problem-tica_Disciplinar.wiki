@@ -168,3 +168,7 @@ Coordenadores e direção podem gerar relatórios para acompanhamento, análise 
 # 8. Diagrama de Caso de Uso
 
 ![Diagrama_Mike](https://github.com/user-attachments/assets/8b94b3ba-e9d7-419d-b8df-5cf605fe52c0)
+
+# Documentação de Classes
+[Document 3.pdf](https://github.com/user-attachments/files/24771210/Document.3.pdf)
+
