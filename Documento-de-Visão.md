@@ -172,3 +172,6 @@ Coordenadores e direção podem gerar relatórios para acompanhamento, análise 
 # Documentação de Classes
 [Document 3.pdf](https://github.com/user-attachments/files/24771210/Document.3.pdf)
 
+
+
+![Sistemas_Advertências](https://github.com/user-attachments/assets/03917a42-b944-49b9-8054-c64027dab00c)
