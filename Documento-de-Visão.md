@@ -167,7 +167,8 @@ Se necessário, o controle disciplinar ou a direção aplica medidas como suspen
 Coordenadores e direção podem gerar relatórios para acompanhamento, análise de comportamento e tomada de decisões institucionais.
 # 8. Diagrama de Caso de Uso
 
-![Diagrama_Mike](https://github.com/user-attachments/assets/8b94b3ba-e9d7-419d-b8df-5cf605fe52c0)
+<img width="888" height="502" alt="image" src="https://github.com/user-attachments/assets/bc4a1c1e-29ec-4ba0-8f1e-ac139ac5601b" />
+
 
 # Documentação de Classes
 [Document 3.pdf](https://github.com/user-attachments/files/24771210/Document.3.pdf)
